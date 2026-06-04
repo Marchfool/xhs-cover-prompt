@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书封面提示词"
+  short_description: "生成真人大字风小红书封面图片提示词，适合教程、测评、种草和效率内容"
+  default_prompt: "Use $xhs-cover-prompt to create a high-click Xiaohongshu cover image prompt."
